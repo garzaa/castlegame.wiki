@@ -1,0 +1,1 @@
+Black Gears are a Mechanism Structure buildable with Stone and Haunt. They perform functions around time manipulation; mostly locking tiles in stasis so they don't age and thus don't have to be repaired. They can speed up time for tiles that perform other functions, to make them age twice as fast but output twice as much in the same turn.
