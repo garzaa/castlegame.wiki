@@ -28,8 +28,9 @@
 
 ## Act 3
 - Played entirely on person-scale. Involves moving through watch towers, villages, and then the capital. Combat is played in turns on a grid.
+- Actions are limited to Cut (destroy a hostile next to you), Block (guard against an incoming attack) and Move.
 - Destroy the king and raze the castle, very little dialogue if any. 
 
 ## Act 3.5
-- Destroy the remaining Black Gears that locked the capital in non-decay stasis. It collapses all at once, and the forest rushes in, reclaiming and rewilding the kingdom.
+- Destroy the Black Gears that locked the capital city in non-decay stasis. It collapses all at once and the dark forest rushes in, reclaiming and rewilding the kingdom.
 - The last scene takes place a hundred years later: A caravan, sent from somewhere else to settle the ruined wilds at the edge of the empire.
