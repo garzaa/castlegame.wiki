@@ -1,1 +1,1 @@
-Haunt is a resource 
+Haunt is a resource required to build several tiles, including Eldritch type tiles (mirrors, prisms and reflecting pools) and [Black Gear](https://github.com/garzaa/castlegame/wiki/Black-Gears) mechanisms. It can be found when Houses and Ruins decay to Abandoned Houses and Haunted Ruins, respectively.
