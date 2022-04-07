@@ -24,7 +24,7 @@
 
 ## Act 2.5
 - Back to person-scale, but the player character's miniature no longer has a base. Or if they do, it's wooded instead of masonry.
-- They briefly reunite with the survivors of the forest's onslaught, explain their motivations (revenge on the kingdom for treating people like another resource to grow)
+- They briefly reunite with the survivors of the forest's onslaught, explain their motivations (revenge on the kingdom for treating people as instruments of expansion)
 
 ## Act 3
 - Played entirely on person-scale. Involves moving through watch towers, villages, and then the capital. Combat is played in turns on a grid.
