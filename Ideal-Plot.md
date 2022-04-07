@@ -9,7 +9,7 @@
 - Play as the town on building-scale.
 - Settling the forest, keeping things from decaying. Uses cut/fix/build but gradually introduces new buildings, eldritch tiles, and mechanics.
 - Standard puzzles, expanding the keep area and making use of the ruins in the area.
-- As levels expand, introduces the Haunt mechanic and eventually forces the player to farm Haunt for [Black Gears](Black Gears)-based structures to manipulate time and lock structures into a state of non-decay.
+- As levels expand, introduces the Haunt mechanic and eventually forces the player to farm Haunt for [Black Gears](https://github.com/garzaa/castlegame/wiki/Black-Gears)-based structures to manipulate time and lock structures into a state of non-decay.
 
 ## Act 1.5
 - Played on personal-scale with movement this time, player ventures deeper into the forest and comes to some revelation that catalyzes their earlier disgust at farming Haunt by disturbing graves and letting people in houses and structures die.
