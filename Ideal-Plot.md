@@ -12,7 +12,8 @@
 - As levels expand, introduces the Haunt mechanic and eventually forces the player to farm Haunt for Black Gears-based structures to manipulate time and lock structures into a state of non-decay.
 
 ## Act 1.5
-- Played on personal-scale with movement this time, player ventures deeper into the forest and comes to some revelation that catalyzes their earlier disgust at farming Haunt by disturbing graves and letting people in houses and structures die. They switch allegiances.
+- Played on personal-scale with movement this time, player ventures deeper into the forest and comes to some revelation that catalyzes their earlier disgust at farming Haunt by disturbing graves and letting people in houses and structures die.
+- They switch allegiances.
 
 ## Act 2
 - Play as the forest on building-scale, almost identically to the town but the objective is to make things decay instead.
