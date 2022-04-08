@@ -32,5 +32,5 @@
 - Destroy the king and raze the castle, very little dialogue if any. 
 
 ## Act 3.5
-- Destroy the gigantic Black Gears that locked the entire capital in non-decay stasis. They stop and turn backwards, reducing the capital to grass as the land returns to wilderness, then they explode.
+- Destroy the gigantic Black Gears that locked the entire capital in non-decay stasis. They stop and turn backwards, reducing the capital to grass as the land returns to wilderness as something like [this](https://music.iamreeder.com/track/stellar) plays.
 - The last scene takes place a hundred years later: A caravan, sent from somewhere else to settle the ruined wilds at the edge of the empire.
