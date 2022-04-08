@@ -32,5 +32,5 @@
 - Destroy the king and raze the castle, very little dialogue if any. 
 
 ## Act 3.5
-- Destroy the Black Gears that locked the capital city in non-decay stasis. It collapses all at once and the dark forest rushes in, reclaiming and rewilding the kingdom.
+- Destroy the Black Gears that locked the capital city in non-decay stasis. They stop and turn backwards, reducing the capital to its foundations as the land returns to wilderness in the span of minutes.
 - The last scene takes place a hundred years later: A caravan, sent from somewhere else to settle the ruined wilds at the edge of the empire.
