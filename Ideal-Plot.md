@@ -34,4 +34,4 @@
 
 ## Act 3.5
 - Destroy the gigantic Black Gears that locked the entire capital in non-decay stasis. They begin to turn backwards, reducing the capital to grass as the land returns to wilderness as something like [this](https://music.iamreeder.com/track/stellar) plays.
-- The last scene takes place a hundred years later: A caravan, sent from somewhere else to settle the ruined wilds at the edge of the empire.
+- The last scene takes place a hundred years later: A caravan, sent out to settle the ruined wilds at the edge of the empire.
