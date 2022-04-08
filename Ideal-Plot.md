@@ -2,7 +2,7 @@
 - A caravan is sent out to settle the ruined wilds at the edge of the empire.
 - Played on personal-scale around the campsite. Introduces cut/fix mechanics (cut wood, fix wagon wheel) and a single buildable tile for the campfire.
 - Basic setting, world is established through dialogue and clicking on items in the area.
-- Player character isn't described much, they don't have many ties to back home. Family was killed by some civil works-related disaster (bridge collapse, dam breaking, famine)
+- Player character isn't described much. We know they don't have many ties to back home. Family was killed in a dam collapse while they were on a mountain visiting a grave.
 - People are represented by miniatures with bases. Grass has a subtle checkerboard pattern.
 - One or two NPCs and some personal effects to click on to get lore, if the player wants it. No forced exposition or dialogue to read.
 
